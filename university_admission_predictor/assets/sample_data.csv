@@ -1,0 +1,11 @@
+applied_university,tier,acceptance_rate,min_gpa_4,min_toefl,avg_annual_tuition_usd,public_or_private,popular_programs,applicant_id,applicant_country,age,gender,applied_program,ug_gpa_4,gre_quant,gre_verbal,toefl,research_pubs,work_experience_months,funding_status,financial_proof_usd
+Stanford University,Top,0.04,3.8,110,56000,Private,"['Computer Science', 'Electrical Engineering', 'MBA']",APP001,India,24,Male,Computer Science,3.9,165,160,115,3,24,self-funded,80000
+MIT,Top,0.06,3.7,105,53000,Private,"['Mechanical Engineering', 'Physics', 'Mathematics']",APP002,China,25,Female,Mechanical Engineering,3.8,167,158,108,1,18,assistantship,60000
+Harvard University,Top,0.05,3.85,110,51000,Private,"['Law', 'Business Administration', 'Medicine']",APP003,USA,26,Male,LLM,3.95,162,165,112,0,36,partial-scholarship,70000
+UC Berkeley,Top,0.12,3.6,100,42000,Public,"['Computer Science', 'Electrical Engineering', 'Business']",APP004,India,23,Female,Computer Science,3.7,163,159,105,2,12,self-funded,65000
+University of Michigan,High,0.22,3.3,95,48000,Public,"['Mechanical Engineering', 'Business Administration', 'Psychology']",APP005,China,25,Prefer not to say,Mechanical Engineering,3.5,158,155,102,1,20,assistantship,55000
+Georgia Tech,High,0.25,3.2,90,35000,Public,"['Computer Science', 'Electrical Engineering', 'Civil Engineering']",APP006,India,24,Male,Computer Science,3.4,160,157,98,0,15,self-funded,50000
+University of Texas,High,0.32,3.1,85,38000,Public,"['Electrical Engineering', 'Business', 'Chemistry']",APP007,China,26,Female,Electrical Engineering,3.3,155,158,95,1,28,partial-scholarship,52000
+University of Illinois,High,0.35,3.0,85,36000,Public,"['Computer Science', 'Mechanical Engineering', 'Physics']",APP008,India,25,Male,Computer Science,3.2,157,156,92,0,18,self-funded,48000
+Purdue University,Mid,0.45,2.8,80,32000,Public,"['Mechanical Engineering', 'Computer Science', 'Agricultural Engineering']",APP009,China,24,Female,Mechanical Engineering,3.0,152,154,88,1,22,assistantship,45000
+University of Florida,Mid,0.42,2.9,80,29000,Public,"['Computer Science', 'Business Administration', 'Civil Engineering']",APP010,India,23,Male,Computer Science,3.1,154,153,89,0,16,self-funded,42000
